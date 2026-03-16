@@ -1,0 +1,27 @@
+body {
+    background-color: red !important;
+}
+
+:root {
+    --color-nav: #232B59;
+    --color-bg-dark: #182240;
+    --color-light: #BF948A;
+    --color-accent: #8C5D58;
+    --color-text: #0D0D0D;
+}
+
+body {
+    background-color: #f4f4f4;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.contenido {
+    background-color: var(--color-light); /* Fondo suave */
+    border: 3px solid var(--color-accent) !important;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Para que los botones se vean mejor */
+.btn:hover {
+    filter: brightness(1.2);
+}
